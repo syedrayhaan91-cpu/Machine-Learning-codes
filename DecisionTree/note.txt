@@ -1,0 +1,27 @@
+When to use decesion tree?
+-less samples
+-non linear data
+-mixed column types(numerical and categorical)
+
+When not to use decesion tree?
+-more samples
+-more complex
+
+advantages of decesion tree?
+-scaling techniques are not required
+-handles non linear data
+
+disadvantages of decesion technique?
+-becomes overfit most of the scenerios(memorizes train data pattern)
+
+
+what if decesion tree fails to capture the patterns?
+solution - ensemble methods or hyperparameter tuning technique
+1)bagging
+2)boosting
+
+if decesion tree becomes overfit(high variance) then we use bagging technique to
+reduce the variance.
+
+if decesion tree becomes underfit(high bias) then we use boosting technique to
+reduce the bias.
